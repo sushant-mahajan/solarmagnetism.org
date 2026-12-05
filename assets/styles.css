@@ -915,7 +915,8 @@ body.gamma-home {
   position: relative;
   z-index: 5;
   display: inline-block;
-  max-width: 100%;
+  width: max-content;
+  max-width: none;
   margin: 0;
   font-size: clamp(1.2rem, 3.55vw, 2.9rem);
   line-height: 1.18;
