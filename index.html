@@ -10,9 +10,11 @@
   <meta property="og:description" content="Solar physics, helioseismology, SDO/HMI data, and mission-relevant space-weather science." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://solarmagnetism.org/" />
-  <meta property="og:image" content="assets/my_pic_HD.png" />
+  <meta property="og:image" content="https://solarmagnetism.org/assets/solar-acceleration.png" />
+  <meta property="og:image:alt" content="Solar acceleration mapped by latitude and year, from Mahajan et al. (2024)" />
+  <link rel="canonical" href="https://solarmagnetism.org/" />
   <link rel="icon" href="assets/solar-mark.svg" type="image/svg+xml" />
-  <link rel="stylesheet" href="assets/styles.css?v=20260527d" />
+  <link rel="stylesheet" href="assets/styles.css?v=20261204" />
   <script defer src="assets/site.js"></script>
   <script type="application/ld+json">
     {
@@ -55,7 +57,7 @@
       <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-label="Toggle navigation">Menu</button>
       <nav class="site-nav" data-nav>
         <a href="#research">Research</a>
-        <a href="#projects">Projects</a>
+        <a href="projects.html">Projects</a>
         <a href="publications.html">Publications</a>
         <a href="talks.html">Talks</a>
         <a href="media.html">Media</a>
@@ -69,27 +71,25 @@
     <section class="gamma-hero gamma-slide">
       <div class="gamma-hero__copy" data-reveal>
         <h1>Sushant S. Mahajan, PhD</h1>
-        <p class="gamma-role">Physical Science Research Scientist · W. W. Hansen Experimental Physics Laboratory · Stanford University</p>
+        <p class="gamma-role">Physical Science Research Scientist · Department of Physics, Stanford University</p>
         <div class="link-row" style="margin-top:0.35rem" data-reveal>
           <a class="link" href="https://orcid.org/0000-0003-1753-8002" target="_blank" rel="noreferrer">ORCID 0000-0003-1753-8002</a>
         </div>
         <blockquote>
-          "I help scientists, mission teams, and data-driven space-weather researchers turn decades of solar observations into reliable measurements of the Sun's internal flows, magnetic evolution, and flare-producing activity--so models of the solar cycle can be tested against reality and future space-weather forecasting can become more physically grounded."
+          I use solar observations to measure how the Sun rotates, how plasma moves toward its poles, and how both change through the solar cycle.
         </blockquote>
         <div class="gamma-actions">
           <a class="button button--primary" href="#research">View Research</a>
           <a class="button button--secondary" href="contact.html">Contact</a>
         </div>
-        <div class="construction-banner gamma-construction" data-reveal>
-          <div class="construction-banner__icon" aria-hidden="true">🚧</div>
-          <div>
-            <strong>Website under construction.</strong>
-            <p>The solar panels are still being aligned. Please wear metaphorical eclipse glasses.</p>
-          </div>
-        </div>
+        <aside class="research-dispatch" aria-label="Research updates">
+          <strong>From the research desk</strong>
+          <p><a href="talks.html#agu-2026">AGU26 invited talk · SH31B-02</a><br>How six techniques compare when measuring the Sun’s rotation.</p>
+          <p><a href="publications.html#subsurface-dynamics">Accepted in Frontiers · November 2026</a><br>What solar oscillations tell us about flows beneath active regions.</p>
+        </aside>
       </div>
       <figure class="gamma-portrait" data-reveal>
-        <img src="assets/my_pic_HD.png" alt="Sushant S. Mahajan portrait" />
+        <img srcset="assets/portrait-640.webp 640w, assets/my_pic_HD.png 1270w" sizes="(max-width: 760px) 92vw, 480px" width="1270" height="1239" src="assets/my_pic_HD.png" alt="Sushant S. Mahajan portrait" />
       </figure>
     </section>
 
@@ -144,7 +144,7 @@
         <h2>Measuring What You Cannot See</h2>
       </div>
       <p class="gamma-lede" data-reveal>
-        In <em>The Sun's Large-Scale Flows I</em>, Sushant and collaborators built a comprehensive catalog of variable solar differential rotation using six complementary measurement techniques--creating a detailed picture of near-surface solar flows from long-baseline observations.
+        Sushant and Lisa Upton co-led the COFFIES Photospheric Flows working group. Sushant led <em>The Sun’s Large-Scale Flows I</em>, the group’s rotation benchmarking paper, comparing six techniques for measuring how the Sun’s rotation varies near its surface.
       </p>
       <div class="gamma-cards gamma-cards--two">
         <article class="gamma-card" data-reveal>
@@ -164,6 +164,10 @@
           <p>Global, time-distance, and ring-diagram seismic inversion methods.</p>
         </article>
       </div>
+      <figure class="science-figure" data-reveal>
+        <a href="https://link.springer.com/article/10.1007/s11207-024-02282-2/figures/6"><img width="1004" height="542" loading="lazy" src="assets/solar-acceleration.png" alt="Two time-latitude maps show bands of acceleration and deceleration converging toward the solar equator." /></a>
+        <figcaption>Where does the Sun speed up? Magenta marks acceleration and green marks deceleration; black lines bound the sunspot belts. The two panels show global helioseismic measurements. Cropped from <a href="https://link.springer.com/article/10.1007/s11207-024-02282-2/figures/6">figure 6, Mahajan et al. (2024)</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption>
+      </figure>
       <p class="gamma-note" data-reveal>
         This work directly supports NASA DRIVE/COFFIES efforts to develop time-evolving catalogs of near-surface solar flows that constrain global flow patterns and their solar-cycle variability.
       </p>
@@ -178,7 +182,7 @@
         <article class="gamma-card" data-reveal>
           <h3>SWAN-SF Dataset</h3>
           <p>Analysis-ready SDO/HMI SHARP vector-magnetogram time series paired with a cross-checked NOAA flare catalog for reproducible space-weather analytics.</p>
-          <a class="link" href="https://doi.org/10.1038/s41597-020-0548-x" target="_blank" rel="noreferrer">Scientific Data</a>
+          <a class="link" href="https://doi.org/10.1038/s41597-020-0548-x" target="_blank" rel="noreferrer">Read the methods</a> · <a class="link" href="https://doi.org/10.7910/DVN/EBCFKM">Download SWAN-SF</a>
         </article>
         <article class="gamma-card" data-reveal>
           <h3>Solar Poles</h3>
@@ -289,7 +293,7 @@
         </article>
         <article class="gamma-card" data-reveal>
           <h3>NASA DRIVE / COFFIES</h3>
-          <p>Collaborates with COFFIES on solar-cycle variability, flow catalogs, and dynamo-relevant constraints.</p>
+          <p>Co-led the Photospheric Flows working group with Lisa Upton to benchmark the Sun’s large-scale flows.</p>
         </article>
         <article class="gamma-card" data-reveal>
           <h3>Stanford Solar Observatories</h3>
@@ -309,11 +313,11 @@
       </div>
       <div class="gamma-metrics">
         <div class="gamma-metric" data-reveal>
-          <strong>653</strong>
+          <strong>773</strong>
           <span>Google Scholar citations</span>
         </div>
         <div class="gamma-metric" data-reveal>
-          <strong>12</strong>
+          <strong>13</strong>
           <span>Google Scholar h-index</span>
         </div>
         <div class="gamma-metric" data-reveal>
@@ -326,7 +330,7 @@
         </div>
       </div>
       <p class="gamma-note" data-reveal>
-        These constraints can be plugged directly into solar dynamo and surface-flux-transport simulations, giving modelers observationally grounded inputs rather than assumed parameters.
+        Citation count and h-index from <a href="https://scholar.google.com/citations?user=Ulbtji0AAAAJ&amp;hl=en">Google Scholar</a>, December 4, 2026.
       </p>
     </section>
 
@@ -354,7 +358,7 @@
         <article data-reveal>
           <span>4</span>
           <h3>Stanford University</h3>
-          <p>Physical Science Research Scientist at HEPL; HMI Science Team; NASA DRIVE/COFFIES collaboration.</p>
+          <p>Physical Science Research Scientist in the Department of Physics; HMI Science Team; NASA DRIVE/COFFIES collaboration.</p>
         </article>
       </div>
     </section>
@@ -409,10 +413,10 @@
     <section class="gamma-section gamma-slide">
       <div class="gamma-section__head" data-reveal>
         <span>Ongoing Projects</span>
-        <h2>A Living Project Notebook</h2>
+        <h2>Inside the Current Projects</h2>
       </div>
       <p class="gamma-lede" data-reveal>
-        The site now has a dedicated place for current projects, draft project descriptions, collaborators, status notes, and future public links.
+        Compare solar-flow measurements, see why polar magnetograms are hard to interpret, or follow an active region from a plain-language question to an HMI time series.
       </p>
       <div class="gamma-actions" data-reveal>
         <a class="button button--primary" href="projects.html">Open Ongoing Projects</a>
@@ -438,6 +442,13 @@
 
   <footer class="footer gamma-footer">
     <div class="site-wrap footer__panel">
+        <div class="construction-banner gamma-construction" data-reveal>
+          <div class="construction-banner__icon" aria-hidden="true">🚧</div>
+          <div>
+            <strong>Website under construction.</strong>
+            <p>The solar panels are still being aligned. Please wear metaphorical eclipse glasses.</p>
+          </div>
+        </div>
       <div class="footer__inner">
         <div>
           <strong>Sushant S. Mahajan</strong>

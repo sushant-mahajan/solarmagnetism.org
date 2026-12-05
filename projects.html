@@ -35,87 +35,35 @@
     <section class="page-hero">
       <div class="site-wrap page-hero__panel" data-reveal>
         <div class="eyebrow">Ongoing projects</div>
-        <h1>A living notebook for current work.</h1>
-        <p>Use this page as a clean public-facing place to expand active projects later: add collaborators, status notes, links, figures, talks, data releases, and short descriptions as each effort becomes ready to show.</p>
+        <h1>Measuring the moving Sun.</h1>
+        <p>Three questions guide my current work: Which solar flows can different instruments agree on? What can we measure near the poles? And how can researchers ask better questions of the solar archive?</p>
       </div>
     </section>
-
     <section class="section">
-      <div class="site-wrap">
-        <div class="section__intro" data-reveal>
+      <div class="site-wrap grid grid--2">
+        <article class="card" data-reveal>
+          <div class="eyebrow">COFFIES · published benchmark</div>
+          <h2>Do six methods see the same rotation?</h2>
+          <p>Lisa Upton and I co-led the COFFIES Photospheric Flows working group. I led our comparison of six techniques, from tracking magnetic patterns to measuring oscillations inside the Sun. The magnetic patterns rotated at rates matching helioseismic flows roughly 25 to 28 megameters below the surface.</p>
+          <p>Our companion study of north-south flow is under review at <em>Solar Physics</em>.</p>
+          <div class="link-row"><a class="link" href="https://doi.org/10.1007/s11207-024-02282-2">Read the rotation benchmark</a><a class="link" href="talks.html#agu-2026">AGU26 invited talk</a></div>
+        </article>
+        <article class="card" data-reveal>
+          <div class="eyebrow">Polar magnetism · ongoing analysis</div>
+          <h2>Seeing past the limb.</h2>
+          <p>From Earth, the Sun’s poles are always close to the edge of the visible disk. I study how that viewing angle distorts HMI magnetic-field maps and which features near the poles remain after accounting for projection.</p>
+          <p>I presented this work at the Solar Physics Division meeting in Anchorage, where I also helped organize the solar-poles session.</p>
+          <a class="link" href="https://baas.aas.org/pub/2025n4i309p04">Read the Anchorage abstract</a>
+        </article>
+        <article class="card project-feature" data-reveal>
           <div>
-            <div class="eyebrow">Active themes</div>
-            <h2>Current project slots.</h2>
+            <div class="eyebrow">JSOC Data Commons · working prototype</div>
+            <h2>Ask a question of the solar archive.</h2>
+            <p>I’m developing AskJSOC to turn plain-language questions into queries and plots of Solar Dynamics Observatory data. In this example, I asked for the magnetic free-energy proxy (TOTPOT) in HMI active-region patch 377, with flare times marked.</p>
+            <p>The curve follows the measured quantity through February 2011. The blue dots identify observations nearest flare starts, not predictions. To check the result, compare the plotted values with the HMI records for the same patch and the timestamps with the flare list.</p>
           </div>
-          <p>These are intentionally written as expandable cards rather than finished project pages.</p>
-        </div>
-
-        <div class="grid grid--2">
-          <article class="card" data-reveal>
-            <div class="eyebrow">Solar flows</div>
-            <h3>Time-evolving near-surface flow catalogs</h3>
-            <p>Placeholder for ongoing work on differential rotation, meridional flow, torsional oscillation, and active-region inflows using long-baseline HMI/SDO and related observations.</p>
-            <div class="card__meta">
-              <span class="chip chip--accent">HMI / SDO</span>
-              <span class="chip">COFFIES</span>
-              <span class="chip">Flow catalogs</span>
-            </div>
-          </article>
-
-          <article class="card" data-reveal>
-            <div class="eyebrow">Polar Sun</div>
-            <h3>High-latitude magnetic structure</h3>
-            <p>Placeholder for current work on polar magnetograms, projection artifacts, circumpolar structure, and polar science questions that connect present HMI data to future mission geometry.</p>
-            <div class="card__meta">
-              <span class="chip chip--accent">Solar poles</span>
-              <span class="chip">Projection effects</span>
-              <span class="chip">Future missions</span>
-            </div>
-          </article>
-
-          <article class="card" data-reveal>
-            <div class="eyebrow">Inference</div>
-            <h3>Surface flux transport and data assimilation</h3>
-            <p>Placeholder for model-observation fusion projects, ensemble Kalman filter experiments, and flow inference from magnetic-field evolution.</p>
-            <div class="card__meta">
-              <span class="chip chip--accent">Data assimilation</span>
-              <span class="chip">SFT models</span>
-              <span class="chip">Uncertainty</span>
-            </div>
-          </article>
-
-          <article class="card" data-reveal>
-            <div class="eyebrow">Space weather</div>
-            <h3>Flare prediction datasets and rare events</h3>
-            <p>Placeholder for ongoing or future work on flare-prediction data products, imbalanced time-series classification, and analysis-ready solar active-region features.</p>
-            <div class="card__meta">
-              <span class="chip chip--accent">SWAN-SF</span>
-              <span class="chip">Rare events</span>
-              <span class="chip">ML-ready data</span>
-            </div>
-          </article>
-
-          <article class="card" data-reveal>
-            <div class="eyebrow">Public science</div>
-            <h3>Solar activity, aurorae, and eclipse outreach</h3>
-            <p>Placeholder for lectures, media appearances, public events, gallery material, short explainers, and science communication projects.</p>
-            <div class="card__meta">
-              <span class="chip chip--accent">Outreach</span>
-              <span class="chip">Media</span>
-              <span class="chip">Public lectures</span>
-            </div>
-          </article>
-
-          <article class="card card--soft" data-reveal>
-            <div class="eyebrow">Template</div>
-            <h3>Add a new current project here</h3>
-            <p>Suggested fields: one-sentence objective, collaborators, current status, public links, relevant paper or talk, figure/video asset, and what the visitor should understand in ten seconds.</p>
-            <div class="card__meta">
-              <span class="chip chip--accent">Ready to expand</span>
-              <span class="chip">Draft copy</span>
-            </div>
-          </article>
-        </div>
+          <figure class="science-figure"><a href="assets/askjsoc-flare-context.webp"><img src="assets/askjsoc-flare-context.webp" loading="lazy" width="1000" height="950" alt="Orange TOTPOT time series for patch 377 with blue markers at observations nearest flare starts." /></a><figcaption>AskJSOC prototype output for HARP 377. Select the plot to enlarge.</figcaption></figure>
+        </article>
       </div>
     </section>
   </main>
